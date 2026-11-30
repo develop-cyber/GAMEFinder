@@ -7,7 +7,7 @@ A SwiftUI iOS app demonstrating game discovery, local title/genre search, genre-
 Abdul Hamid Haidari\
 Chris Nguyen\
 Colton Philips\
-Moses Bui\
+Moses Bui
 
 ## Open in Xcode
 Double-click `GAMEFinder.xcodeproj`. Choose an iPhone simulator and press Cmd+R. Requires Xcode with iOS 17+ SDK. Set your own signing team if deploying to an iPhone.
